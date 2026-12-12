@@ -6,6 +6,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%7C%20Auth%20%7C%20Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Gemini](https://img.shields.io/badge/Gemini-AI%20Powered-8E75B2?style=flat-square&logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
 
+> **Father, Software Engineer, Technical IT Coach, Writer, Triathlete & Music Aficionado.**
 > **"Sabi"** */’sah-bee/* (v.) — *To understand deeply.*
 > Building AI-native production systems, developer guardrails, and applications that blend **Logic & Productivity**, **Culture & Context**, and **Community & Wellness**.
 
@@ -15,15 +16,16 @@
 
 | Live Endpoint | Pod / Category | Stack & Highlights |
 | :--- | :--- | :--- |
-| [**Sabi Ecosystem Launchpad**](https://sabiai.work)<br>🔓 [Public Repo](https://github.com/stefanasemota/sabiai.work) | 🌐 Core Hub | Next.js App Router, TypeScript, Tailwind CSS, Firebase, Genkit |
+| [**Sabi Ecosystem Launchpad**](https://sabiai.work)<br>[Public Repo](https://github.com/stefanasemota/sabiai.work) | 🌐 Core Hub | Next.js App Router, TypeScript, Tailwind CSS, Firebase, Genkit |
+| [**Our Mumu Don Do**](https://our-mumu-don-do.sabiai.work)<br>[Public Repo](https://github.com/stefanasemota/our-mumu-don-do) | 🎭 Culture & Context | Interactive platform for Nigerian heritage & civic education |
+| **Retro-Lite** (`retro.sabiai.work`, *Private Beta*)<br>[Public Repo](https://github.com/stefanasemota/retro-lite) | ⚡ Logic & Productivity | Lean & Agile retrospectives with focused drill-downs for high-performing teams |
 | [**SABI-MOVE**](https://move.sabiai.work)<br>🔒 *Private Repo* | 🚴 Telemetry & Wellness | Real-time GPS endurance HUD, MapLibre GL vector engine, Firebase RTDB & Firestore |
 | [**NaijaSpeak**](https://naijaspeak.sabiai.work)<br>🔒 *Private Repo* | 🗣️ Culture & Context | AI-powered Nigerian Pidgin translation & cultural audio platform |
 | [**Mile 2 Radio (M2R)**](https://m2r.sabiai.work/dashboard)<br>🔒 *Private Repo* | 📻 Culture & Context | Live Afrobeat broadcaster & synchronized streaming dashboard |
-| [**Our Mumu Don Do**](https://our-mumu-don-do.sabiai.work)<br>🔓 [Public Repo](https://github.com/stefanasemota/our-mumu-don-do) | 🎭 Culture & Context | Interactive platform for Nigerian heritage & civic education |
 | [**Aqualog**](https://aqualog.asemota.ch/)<br>🔒 *Private Repo* | 🌊 Community & Wellness | Intelligent session tracking & thermal analytics for coldwater swimmers |
 | [**G-Kicker Coach**](https://coach.g-kicker.sabiai.work)<br>🔒 *Private Repo* | ⚽ Community & Wellness | Digital soccer training plans & drill management for youth coaches (U6–U7) |
-| **Retro-Lite** (`retro.sabiai.work`, *Private Beta*)<br>🔓 [Public Repo](https://github.com/stefanasemota/retro-lite) | ⚡ Logic & Productivity | Lean & Agile retrospectives with focused drill-downs for high-performing teams |
-| **Refine & Facilitator** (`refine.sabiai.work` / `facilitator.sabiai.work`)<br>🔒 *Private Repo* | 🧠 Logic & Productivity | AI toolkit for prompt engineers & agile team-building facilitation suite |
+| [**Refine**](https://studio--prompt-polish-pv3vc.us-central1.hosted.app/login) & **Facilitator** (`facilitator.sabiai.work`)<br>🔒 *Private Repo* | 🧠 Logic & Productivity | AI toolkit for prompt engineers & agile team-building facilitation suite |
+| **DiskLens** *(Native macOS App)*<br>🔒 *Private Repo* | ⚡ Logic & Productivity | Native macOS SwiftUI disk visualizer & deep cleaner for APFS volumes, AI/ML caches & dev bloat |
 
 ---
 
