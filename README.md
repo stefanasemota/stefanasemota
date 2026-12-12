@@ -13,18 +13,17 @@
 
 ## 🚀 Live Production Systems Matrix
 
-| System | Pod / Category | Live Endpoint | Stack & Highlights |
-| :--- | :--- | :--- | :--- |
-| **[Sabi Ecosystem Launchpad](https://github.com/stefanasemota/sabiai.work)** | 🌐 Core Hub | [**sabiai.work**](https://sabiai.work) | Next.js App Router, TypeScript, Tailwind CSS, Firebase, Genkit |
-| **SABI-MOVE** | 🚴 Telemetry & Wellness | [**move.sabiai.work**](https://move.sabiai.work) | Real-time GPS endurance HUD, MapLibre GL vector engine, Firebase RTDB & Firestore |
-| **NaijaSpeak** | 🗣️ Culture & Context | [**naijaspeak.sabiai.work**](https://naijaspeak.sabiai.work) | AI-powered Nigerian Pidgin translation & cultural audio platform |
-| **Mile 2 Radio (M2R)** | 📻 Culture & Context | [**m2r.sabiai.work**](https://m2r.sabiai.work/dashboard) | Live Afrobeat broadcaster & synchronized streaming dashboard |
-| **[Our Mumu Don Do](https://github.com/stefanasemota/our-mumu-don-do)** | 🎭 Culture & Context | [**our-mumu-don-do.sabiai.work**](https://our-mumu-don-do.sabiai.work) | Interactive platform for Nigerian heritage & civic education |
-| **Aqualog** | 🌊 Community & Wellness | [**aqualog.asemota.ch**](https://aqualog.asemota.ch/) | Intelligent session tracking & thermal analytics for coldwater swimmers |
-| **G-Kicker Coach** | ⚽ Community & Wellness | [**coach.g-kicker.sabiai.work**](https://coach.g-kicker.sabiai.work) | Digital soccer training plans & drill management for youth coaches (U6–U7) |
-| **Kids Cup Helpers** | 🤝 Community & Wellness | [**Live App**](https://studio--studio-8868769584-6a914.us-central1.hosted.app) | Volunteer & shift planning system for the FC Gelterkinden Kids Cup |
-| **[Retro-Lite](https://github.com/stefanasemota/retro-lite)** | ⚡ Logic & Productivity | `retro.sabiai.work` *(Private Beta)* | Lean & Agile retrospectives with focused drill-downs for high-performing teams |
-| **Refine & Facilitator** | 🧠 Logic & Productivity | `refine.sabiai.work` / `facilitator.sabiai.work` | AI toolkit for prompt engineers & agile team-building facilitation suite |
+| Live Endpoint | Pod / Category | Stack & Highlights |
+| :--- | :--- | :--- |
+| [**Sabi Ecosystem Launchpad**](https://sabiai.work)<br>🔓 [Public Repo](https://github.com/stefanasemota/sabiai.work) | 🌐 Core Hub | Next.js App Router, TypeScript, Tailwind CSS, Firebase, Genkit |
+| [**SABI-MOVE**](https://move.sabiai.work)<br>🔒 *Private Repo* | 🚴 Telemetry & Wellness | Real-time GPS endurance HUD, MapLibre GL vector engine, Firebase RTDB & Firestore |
+| [**NaijaSpeak**](https://naijaspeak.sabiai.work)<br>🔒 *Private Repo* | 🗣️ Culture & Context | AI-powered Nigerian Pidgin translation & cultural audio platform |
+| [**Mile 2 Radio (M2R)**](https://m2r.sabiai.work/dashboard)<br>🔒 *Private Repo* | 📻 Culture & Context | Live Afrobeat broadcaster & synchronized streaming dashboard |
+| [**Our Mumu Don Do**](https://our-mumu-don-do.sabiai.work)<br>🔓 [Public Repo](https://github.com/stefanasemota/our-mumu-don-do) | 🎭 Culture & Context | Interactive platform for Nigerian heritage & civic education |
+| [**Aqualog**](https://aqualog.asemota.ch/)<br>🔒 *Private Repo* | 🌊 Community & Wellness | Intelligent session tracking & thermal analytics for coldwater swimmers |
+| [**G-Kicker Coach**](https://coach.g-kicker.sabiai.work)<br>🔒 *Private Repo* | ⚽ Community & Wellness | Digital soccer training plans & drill management for youth coaches (U6–U7) |
+| **Retro-Lite** (`retro.sabiai.work`, *Private Beta*)<br>🔓 [Public Repo](https://github.com/stefanasemota/retro-lite) | ⚡ Logic & Productivity | Lean & Agile retrospectives with focused drill-downs for high-performing teams |
+| **Refine & Facilitator** (`refine.sabiai.work` / `facilitator.sabiai.work`)<br>🔒 *Private Repo* | 🧠 Logic & Productivity | AI toolkit for prompt engineers & agile team-building facilitation suite |
 
 ---
 
@@ -32,7 +31,6 @@
 
 * **[`vibe-coding-guardrail`](https://github.com/stefanasemota/vibe-coding-guardrail)** — Zero-dependency **Python** plugin built natively for **Google Antigravity** (v2.0), pairing deterministic lifecycle hooks (`session_start`, `branch_guard`, `adr_check`) with a lean **3-Stage Loop** and **8 skills** (`vibe-coder`, `aos-vibecode`, `aos-verify`, `aos-check-for-security-issues`, `aos-audit-project`, `aos-vibecode-update`, plus vendored local `caveman` & `caveman-compress`).
 * **[`chyg`](https://github.com/stefanasemota/chyg)** — Zero-dependency macOS Python CLI/TUI to audit AI coding agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, and skill packs).
-* **[`shoplistingauditer`](https://github.com/stefanasemota/shoplistingauditer)** — Etsy v3 shop & listing review, 100-point SEO/conversion audit engine, atomic JSON patch optimizer, preview-diff dashboard, and Antigravity Plugin.
 * **[`sabi-auth-lib`](https://github.com/stefanasemota/sabi-auth-lib)** — Shared authentication & authorization library powering the Sabi microservice and web ecosystem.
 * **[`stripe-Core-Service`](https://github.com/stefanasemota/stripe-Core-Service)** — Core Stripe payment processing, webhook verification, and subscription service integration.
 * **[`sabi-logger`](https://github.com/stefanasemota/sabi-logger)** — Standardized structured logging utility across Sabi applications.
